@@ -1,0 +1,1 @@
+docker build -t digg/vue-app .
